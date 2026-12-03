@@ -3,7 +3,7 @@
 The website of [Realis Studio](https://realisstudio.com), a small web and software studio, in English, French and Dutch.
 Static pages served from Cloudflare's edge, with one small Worker for the contact form, redirects and the canonical address.
 
-> A clean snapshot of a private repository, shared for review.
+> **Public showcase.** The production code lives in a private repository (479 commits since September 2026), kept private to protect client information.
 
 | A project page (sample data) | On a phone, in French |
 |---|---|
